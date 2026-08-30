@@ -22,3 +22,7 @@ $\color{#C1E7D5}{˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁𖥔 ݁˖}$
 <p align="center">
 $\color{#B55F71}{Luh-luh-love}$ $me,$ $\color{#DDE4C5}{Ha-ha-hold}$ $me.$
 </p>
+<p align="center">
+<img src="https://i.postimg.cc/NM5hNmPK/IMG-20260830-223938-120.jpg"/>
+</p>
+<p align="center"> me and my main fict boyfie <3 </p>
