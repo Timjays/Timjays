@@ -14,7 +14,7 @@
   <br> <a href="https://ramune.cc/timjays">ramune</a> $\color{#CBBFB2}{٭}$ <a href="https://halos.atabook.org/">ata</a> $\color{#CBBFB2}{٭}$ <a href="https://rentry.co/puplamb">shared</a> $\color{#CBBFB2}{٭}$ <a href="https://timcest.straw.page/">strawpage</a> $\color{#CBBFB2}{٭}$ <a href="https://pronouns.cc/@starker">prns.cc</a>
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=300&style=italic&size=32&duration=4000&pause=1000&color=B6867F&center=true&vCenter=true&width=700&height=40&lines=Detective+Comics;Marvel;The+Crowded+Room;Omniscient+Reader's+Viewpoint;Bungo+Stray+DDogsAnd+More!;" alt="Fandoms" /><br />
+  <img src="https://readme-typing-svg.demolab.com?font=Grandstander&weight=300&style=italic&size=32&duration=4000&pause=1000&color=B6867F&center=true&vCenter=true&width=700&height=40&lines=Detective+Comics;Marvel;The+Crowded+Room;Omniscient+Reader's+Viewpoint;Bungo+Stray+Dogs;And+More!;" alt="Fandoms" /><br />
 </p>
 <p align="center">
 <img src="https://i.postimg.cc/3NJFF3cm/1798538972566-20261229181300.png" />
